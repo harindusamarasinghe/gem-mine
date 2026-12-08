@@ -110,6 +110,12 @@ def load_photos():
     for key, (fname, alt, cap) in C.PHOTOS.items():
         path = os.path.join(PHOTOS_IN, fname)
         if not os.path.exists(path):
+            # accept the same name with another extension (.png, .jpeg, .webp ...)
+            stem = os.path.splitext(fname)[0]
+            for ext in (".jpg", ".jpeg", ".png", ".webp", ".JPG", ".JPEG", ".PNG", ".heic"):
+                if os.path.exists(os.path.join(PHOTOS_IN, stem + ext)):
+                    path = os.path.join(PHOTOS_IN, stem + ext); break
+        if not os.path.exists(path):
             MANIFEST[key] = {"plate": True, "alt": alt, "caption": cap}
             print(f"  {key:16s} -- no photo yet, using illustration ({fname})")
             continue
@@ -514,8 +520,8 @@ def planner_block():
               <option value="Udawalawe">Pickup: Udawalawe</option>
               <option value="Somewhere else">Pickup: somewhere else</option>
             </select></label>
-          <label class="field"><span class="sr">Your name</span><input type="text" id="f-name" placeholder="Your name (optional)" autocomplete="name"></label>
-          <label class="field"><span class="sr">Hotel</span><input type="text" id="f-hotel" placeholder="Hotel or guesthouse (optional)"></label>
+          <label class="field"><span class="sr">Your name</span><input type="text" id="f-name" placeholder="Name (optional)" autocomplete="name"></label>
+          <label class="field"><span class="sr">Hotel</span><input type="text" id="f-hotel" placeholder="Hotel (optional)"></label>
           <label class="field full"><span class="sr">Notes</span><textarea id="f-note" placeholder="Anything Harindu should know? Children, timing, a tight connection&hellip;"></textarea></label>
         </div>
       </div>
@@ -613,7 +619,7 @@ def page_home():
     body = f"""
 <header class="hero" id="top">
   <div class="wrap">
-    <div>
+    <div class="hero-copy">
       <span class="note">Ayubowan, welcome to Ratnapura!</span>
       <h1>Go hunting for sapphires in the <em>City of Gems</em></h1>
       <p class="intro">Private day tours from Ratnapura, Sri Lanka. Walk into a real working gem pit, wash river gravel with local miners and watch rough stones being cut. Or swap the mud for a rainforest trek or a waterfall swim. Your host is local guide {S['host']}.</p>
@@ -663,18 +669,7 @@ def page_home():
   </div>
 </section>
 
-<section class="sec gems" id="gems">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="kicker">Gem school, short version</span>
-      <h2 class="h2">What you might <em>find</em></h2>
-      <p class="lead">Sri Lanka produces an unusual number of gem species for its size. These are the stones that turn up around Ratnapura.</p>
-    </div>
-    <div class="gem-row four">{gems}</div>
-    <p class="gems-foot">Ask Harindu, he grew up around the gem trade!</p>
-    <p style="text-align:center;margin-top:22px"><a class="btn btn-line" style="color:#F1E7D4;border-color:rgba(241,231,212,.5)" href="/guides/gem-mining-in-ratnapura/">How the mining works</a></p>
-  </div>
-</section>
+{planner_block()}
 
 <section class="sec host" id="guide">
   <div class="wrap">
@@ -719,7 +714,7 @@ def page_home():
       <h2 class="h2">What guests <em>say</em></h2>
       <p class="lead">Reviews from guests who spent a day in Ratnapura with Harindu, left on GetYourGuide.</p>
     </div>
-    <div class="reviews-grid">{reviews}</div>
+    <div class="reviews-grid rail">{reviews}</div>
     <div class="reviews-cta"><a class="btn btn-line" href="{C.TOUR_BY_SLUG['ratnapura-gem-mine-tour']['gyg']}" target="_blank" rel="noopener">Read all reviews on GetYourGuide &#8599;</a></div>
   </div>
 </section>
@@ -731,13 +726,24 @@ def page_home():
       <h2 class="h2">Travel <em>guides</em></h2>
       <p class="lead">Practical answers to what visitors ask most about Ratnapura.</p>
     </div>
-    <div class="pkg-grid three">{''.join(guide_card(g) for g in C.GUIDES)}</div>
+    <div class="pkg-grid three rail">{''.join(guide_card(g) for g in C.GUIDES)}</div>
   </div>
 </section>
 
-{planner_block()}
-
 {faq_block(C.HOME_FAQ)}
+
+<section class="sec gems" id="gems">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">Gem school, short version</span>
+      <h2 class="h2">What you might <em>find</em></h2>
+      <p class="lead">Sri Lanka produces an unusual number of gem species for its size. These are the stones that turn up around Ratnapura.</p>
+    </div>
+    <div class="gem-row four">{gems}</div>
+    <p class="gems-foot">Ask Harindu, he grew up around the gem trade!</p>
+    <p style="text-align:center;margin-top:22px"><a class="btn btn-line" style="color:#F1E7D4;border-color:rgba(241,231,212,.5)" href="/guides/gem-mining-in-ratnapura/">How the mining works</a></p>
+  </div>
+</section>
 """
     return layout(
         title=f"Ratnapura Gem Mine Tours, Sri Lanka | {S['name']}",
@@ -851,7 +857,7 @@ def page_tour(t):
 
 <section class="sec packages"><div class="wrap">
   <div class="sec-head center"><span class="kicker">Also from Ratnapura</span><h2 class="h2">Other <em>days out</em></h2></div>
-  <div class="pkg-grid three">{''.join(pkg_card(x, sizes="(min-width:1100px) 370px, (min-width:760px) 46vw, 92vw") for x in others)}</div>
+  <div class="pkg-grid three rail">{''.join(pkg_card(x, sizes="(min-width:1100px) 370px, (min-width:760px) 46vw, 92vw") for x in others)}</div>
 </div></section>
 """
     return layout(title=t["title"], desc=t["meta"], path=f'/tours/{t["slug"]}/', body=body,

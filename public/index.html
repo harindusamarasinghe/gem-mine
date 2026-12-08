@@ -48,7 +48,7 @@
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div>
+    <div class="hero-copy">
       <span class="note">Ayubowan, welcome to Ratnapura!</span>
       <h1>Go hunting for sapphires in the <em>City of Gems</em></h1>
       <p class="intro">Private day tours from Ratnapura, Sri Lanka. Walk into a real working gem pit, wash river gravel with local miners and watch rough stones being cut. Or swap the mud for a rainforest trek or a waterfall swim. Your host is local guide Harindu Samarasinghe.</p>
@@ -195,25 +195,62 @@
   </div>
 </section>
 
-<section class="sec gems" id="gems">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="kicker">Gem school, short version</span>
-      <h2 class="h2">What you might <em>find</em></h2>
-      <p class="lead">Sri Lanka produces an unusual number of gem species for its size. These are the stones that turn up around Ratnapura.</p>
-    </div>
-    <div class="gem-row four"><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8h24l8 10-20 20L4 18z" fill="#2B4D96"/><path d="M4 18h40M12 8l4 10-4 0M36 8l-4 10 4 0M16 18l8 20 8-20" stroke="#A9C0EE" stroke-width="1.2" fill="none"/></svg>
-  <h3>Blue sapphire</h3><p>The stone Ratnapura is built on. Ceylon blue runs lighter and brighter than Burmese or Australian material, and the best of it is cornflower.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8h24l8 10-20 20L4 18z" fill="#E4825C"/><path d="M4 18h40M16 18l8 20 8-20" stroke="#FBD9C8" stroke-width="1.2" fill="none"/><path d="M12 8h12l-8 10z" fill="#EFA98A"/></svg>
-  <h3>Padparadscha</h3><p>Pink and orange at the same time, named for the lotus blossom. Sri Lanka is its classic source and a true one is rarer than a fine blue.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="19" ry="15" fill="#A11B38"/><ellipse cx="24" cy="24" rx="11" ry="8" fill="none" stroke="#E8788F" stroke-width="1.2"/><path d="M5 24h38M24 9v30M11 13l26 22M37 13L11 35" stroke="#C7405C" stroke-width=".9"/></svg>
-  <h3>Ruby</h3><p>Red corundum — chemically the same mineral as sapphire, coloured by chromium instead of iron and titanium.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l17 10v20L24 44 7 34V14z" fill="#D9A520"/><path d="M7 14l17 10 17-10M24 24v20M7 34l17-10 17 10" stroke="#F7E3A6" stroke-width="1.2" fill="none"/></svg>
-  <h3>Yellow sapphire</h3><p>Common in the same gravel as the blues, from pale straw to deep golden.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ce" x1="0" x2="1"><stop offset=".4" stop-color="#8F6B22" stop-opacity="0"/><stop offset=".5" stop-color="#FFF3CC"/><stop offset=".6" stop-color="#8F6B22" stop-opacity="0"/></linearGradient></defs><ellipse cx="24" cy="24" rx="14" ry="19" fill="#9A7A2E"/><ellipse cx="24" cy="24" rx="14" ry="19" fill="url(#ce)"/></svg>
-  <h3>Cat's eye</h3><p>Chrysoberyl with a band of light that slides across the dome as you turn it. Sri Lanka produces the benchmark material.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="18" ry="15" fill="#DDE4EC"/><ellipse cx="20" cy="20" rx="10" ry="6" fill="#9FBDE8" opacity=".75"/><ellipse cx="17" cy="18" rx="4" ry="2" fill="#fff"/></svg>
-  <h3>Moonstone</h3><p>Feldspar with a blue sheen floating under the surface. Mined mostly around Meetiyagoda rather than here, but you will see plenty of it.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 12-15 26L9 17z" fill="#C2436A"/><path d="M9 17h30M24 5l-5 12 5 26 5-26-5-12" stroke="#F0A6BC" stroke-width="1.1" fill="none"/></svg>
-  <h3>Spinel</h3><p>Mistaken for ruby for most of history, including in more than one crown jewel. Sri Lanka yields fine red, pink and blue.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 7v16l-14 9-14-9V13z" fill="#7A2E1E"/><path d="M10 13l14 8 14-8M24 21v17" stroke="#C97A62" stroke-width="1.2" fill="none"/><circle cx="24" cy="21" r="3" fill="#E3A58F" opacity=".6"/></svg>
-  <h3>Garnet & tourmaline</h3><p>The everyday stones of the gravel — useful for learning to tell weight, lustre and colour apart before you handle anything expensive.</p></div></div>
-    <p class="gems-foot">Ask Harindu, he grew up around the gem trade!</p>
-    <p style="text-align:center;margin-top:22px"><a class="btn btn-line" style="color:#F1E7D4;border-color:rgba(241,231,212,.5)" href="/guides/gem-mining-in-ratnapura/">How the mining works</a></p>
+
+<section class="sec plan" id="plan">
+ <div class="wrap">
+  <div class="sec-head">
+    <span class="kicker">Plan &amp; book</span>
+    <h2 class="h2">Build your day, <em>get a straight price</em></h2>
+    <p class="lead">Pick a tour, a date and a pickup point. Everything you choose is written into a WhatsApp message for Harindu, who replies with availability. No booking fee, no deposit, no card details.</p>
   </div>
+  <div class="plan-grid">
+    <form class="form" id="planner" onsubmit="return false">
+      <div><span class="flabel">1 &middot; Which tour</span><div class="opt-grid"><label class="opt"><input type="radio" name="tour" value="ratnapura-gem-mine-tour" checked data-price="60" data-name="Ratnapura Gem Mine Tour with Lapidary Workshop"><span>Gem Mine Tour<small>About 4 hours &middot; $60</small></span></label><label class="opt"><input type="radio" name="tour" value="gem-mine-and-waterfall-day" data-price="90" data-name="Gem Mine and Bopath Ella Waterfall Day"><span>Gem Mine + Waterfall<small>Full day, about 7 hours &middot; $90</small></span></label><label class="opt"><input type="radio" name="tour" value="sinharaja-rainforest-tour" data-price="70" data-name="Sinharaja Rainforest Tour from Ratnapura"><span>Sinharaja Rainforest<small>About 7 hours &middot; $70</small></span></label><label class="opt"><input type="radio" name="tour" value="bopath-ella-waterfall-tour" data-price="40" data-name="Bopath Ella Waterfall Tour from Ratnapura"><span>Bopath Ella<small>About 4 hours &middot; $40</small></span></label></div></div>
+      <div><span class="flabel">2 &middot; How many of you</span><div class="guests"><label class="opt"><input type="radio" name="guests" value="1"><span>1</span></label><label class="opt"><input type="radio" name="guests" value="2" checked><span>2</span></label><label class="opt"><input type="radio" name="guests" value="3"><span>3</span></label><label class="opt"><input type="radio" name="guests" value="4+"><span>4+</span></label></div></div>
+      <div><span class="flabel">3 &middot; When and where</span>
+        <div class="fields">
+          <label class="field"><span class="sr">Preferred date</span><input type="date" id="f-date"></label>
+          <label class="field"><span class="sr">Pickup</span>
+            <select id="f-pickup">
+              <option value="Ratnapura city">Pickup: Ratnapura city (free)</option>
+              <option value="Pelmadulla / Kuruwita / Balangoda">Pickup: nearby town (small fee)</option>
+              <option value="Colombo">Pickup: Colombo</option>
+              <option value="Galle / south coast">Pickup: Galle / south coast</option>
+              <option value="Ella / hill country">Pickup: Ella / hill country</option>
+              <option value="Udawalawe">Pickup: Udawalawe</option>
+              <option value="Somewhere else">Pickup: somewhere else</option>
+            </select></label>
+          <label class="field"><span class="sr">Your name</span><input type="text" id="f-name" placeholder="Name (optional)" autocomplete="name"></label>
+          <label class="field"><span class="sr">Hotel</span><input type="text" id="f-hotel" placeholder="Hotel (optional)"></label>
+          <label class="field full"><span class="sr">Notes</span><textarea id="f-note" placeholder="Anything Harindu should know? Children, timing, a tight connection&hellip;"></textarea></label>
+        </div>
+      </div>
+    </form>
+
+    <aside class="ticket" aria-label="Your quote">
+      <div class="ticket-head"><b>Your day</b><span>Draft</span></div>
+      <div class="ticket-body">
+        <div class="trow"><span>Tour</span><span id="t-tour">&mdash;</span></div>
+        <div class="trow"><span>Date</span><span id="t-date">&mdash;</span></div>
+        <div class="trow"><span>Guests</span><span id="t-guests">2</span></div>
+        <div class="trow"><span>Pickup</span><span id="t-pickup">Ratnapura city</span></div>
+      </div>
+      <div class="perf" aria-hidden="true"><i></i></div>
+      <div class="ticket-foot">
+        <div class="total"><span>Total</span><b id="t-total"><sup>$</sup>60</b></div>
+        <p class="flat" id="t-note">Flat rate for the whole group, up to 3 guests.</p>
+        <a class="btn btn-wa" id="t-send" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Send to Harindu</a>
+        <p class="tiny">Opens WhatsApp with the details filled in. Nothing is charged and nothing is confirmed until Harindu replies.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="how">
+    <div><h3>You send</h3><p>One tap puts your tour, date and pickup into a WhatsApp message.</p></div>
+    <div><h3>Harindu replies</h3><p>He confirms the date and agrees a pickup time with you.</p></div>
+    <div><h3>You pay on the day</h3><p>Cash after the tour. No deposit, no booking fee.</p></div>
+  </div>
+ </div>
 </section>
 
 <section class="sec host" id="guide">
@@ -259,7 +296,7 @@
       <h2 class="h2">What guests <em>say</em></h2>
       <p class="lead">Reviews from guests who spent a day in Ratnapura with Harindu, left on GetYourGuide.</p>
     </div>
-    <div class="reviews-grid"><blockquote class="postcard">
+    <div class="reviews-grid rail"><blockquote class="postcard">
   <div class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
   <p>“The best experience in Sri Lanka! The people are very nice and it provides great insight into the history of gems. Climbing into the pit and meeting the miners was completely unforgettable.”</p>
   <div class="who">Beka</div><div class="from">via GetYourGuide · Feb 2026</div>
@@ -283,7 +320,7 @@
       <h2 class="h2">Travel <em>guides</em></h2>
       <p class="lead">Practical answers to what visitors ask most about Ratnapura.</p>
     </div>
-    <div class="pkg-grid three"><article class="pkg">
+    <div class="pkg-grid three rail"><article class="pkg">
   <div class="pkg-media"><div class="ph  "><picture><source type="image/avif" srcset="/img/shaft-descent-card440.54368bb0.avif 440w, /img/shaft-descent-card720.54368bb0.avif 720w, /img/shaft-descent-card1000.54368bb0.avif 1000w" sizes="(min-width:1100px) 370px, (min-width:760px) 46vw, 92vw"><source type="image/webp" srcset="/img/shaft-descent-card440.54368bb0.webp 440w, /img/shaft-descent-card720.54368bb0.webp 720w, /img/shaft-descent-card1000.54368bb0.webp 1000w" sizes="(min-width:1100px) 370px, (min-width:760px) 46vw, 92vw"><img src="/img/shaft-descent-card720.54368bb0.jpg" alt="A visitor climbing down the timber-braced shaft of a Ratnapura gem mine" width="1932" height="1449" loading="lazy" decoding="async" style="background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCnEsK+b5rArH0YDIxUzalHcQ+Sk8jSnoB3OMelUoZES0lfHmCVvn3en+c1U2FLuYQqY3jG4DPQDBrHl03NnoassSRvCqooQggoM4P60koj+0F/LG/btyCenSiis7jP/9k=)"></picture></div>
     <span class="ribbon green">Guide</span></div>
   <div class="pkg-body">
@@ -314,68 +351,31 @@
   </div>
 </section>
 
-
-<section class="sec plan" id="plan">
- <div class="wrap">
-  <div class="sec-head">
-    <span class="kicker">Plan &amp; book</span>
-    <h2 class="h2">Build your day, <em>get a straight price</em></h2>
-    <p class="lead">Pick a tour, a date and a pickup point. Everything you choose is written into a WhatsApp message for Harindu, who replies with availability. No booking fee, no deposit, no card details.</p>
-  </div>
-  <div class="plan-grid">
-    <form class="form" id="planner" onsubmit="return false">
-      <div><span class="flabel">1 &middot; Which tour</span><div class="opt-grid"><label class="opt"><input type="radio" name="tour" value="ratnapura-gem-mine-tour" checked data-price="60" data-name="Ratnapura Gem Mine Tour with Lapidary Workshop"><span>Gem Mine Tour<small>About 4 hours &middot; $60</small></span></label><label class="opt"><input type="radio" name="tour" value="gem-mine-and-waterfall-day" data-price="90" data-name="Gem Mine and Bopath Ella Waterfall Day"><span>Gem Mine + Waterfall<small>Full day, about 7 hours &middot; $90</small></span></label><label class="opt"><input type="radio" name="tour" value="sinharaja-rainforest-tour" data-price="70" data-name="Sinharaja Rainforest Tour from Ratnapura"><span>Sinharaja Rainforest<small>About 7 hours &middot; $70</small></span></label><label class="opt"><input type="radio" name="tour" value="bopath-ella-waterfall-tour" data-price="40" data-name="Bopath Ella Waterfall Tour from Ratnapura"><span>Bopath Ella<small>About 4 hours &middot; $40</small></span></label></div></div>
-      <div><span class="flabel">2 &middot; How many of you</span><div class="guests"><label class="opt"><input type="radio" name="guests" value="1"><span>1</span></label><label class="opt"><input type="radio" name="guests" value="2" checked><span>2</span></label><label class="opt"><input type="radio" name="guests" value="3"><span>3</span></label><label class="opt"><input type="radio" name="guests" value="4+"><span>4+</span></label></div></div>
-      <div><span class="flabel">3 &middot; When and where</span>
-        <div class="fields">
-          <label class="field"><span class="sr">Preferred date</span><input type="date" id="f-date"></label>
-          <label class="field"><span class="sr">Pickup</span>
-            <select id="f-pickup">
-              <option value="Ratnapura city">Pickup: Ratnapura city (free)</option>
-              <option value="Pelmadulla / Kuruwita / Balangoda">Pickup: nearby town (small fee)</option>
-              <option value="Colombo">Pickup: Colombo</option>
-              <option value="Galle / south coast">Pickup: Galle / south coast</option>
-              <option value="Ella / hill country">Pickup: Ella / hill country</option>
-              <option value="Udawalawe">Pickup: Udawalawe</option>
-              <option value="Somewhere else">Pickup: somewhere else</option>
-            </select></label>
-          <label class="field"><span class="sr">Your name</span><input type="text" id="f-name" placeholder="Your name (optional)" autocomplete="name"></label>
-          <label class="field"><span class="sr">Hotel</span><input type="text" id="f-hotel" placeholder="Hotel or guesthouse (optional)"></label>
-          <label class="field full"><span class="sr">Notes</span><textarea id="f-note" placeholder="Anything Harindu should know? Children, timing, a tight connection&hellip;"></textarea></label>
-        </div>
-      </div>
-    </form>
-
-    <aside class="ticket" aria-label="Your quote">
-      <div class="ticket-head"><b>Your day</b><span>Draft</span></div>
-      <div class="ticket-body">
-        <div class="trow"><span>Tour</span><span id="t-tour">&mdash;</span></div>
-        <div class="trow"><span>Date</span><span id="t-date">&mdash;</span></div>
-        <div class="trow"><span>Guests</span><span id="t-guests">2</span></div>
-        <div class="trow"><span>Pickup</span><span id="t-pickup">Ratnapura city</span></div>
-      </div>
-      <div class="perf" aria-hidden="true"><i></i></div>
-      <div class="ticket-foot">
-        <div class="total"><span>Total</span><b id="t-total"><sup>$</sup>60</b></div>
-        <p class="flat" id="t-note">Flat rate for the whole group, up to 3 guests.</p>
-        <a class="btn btn-wa" id="t-send" href="#" target="_blank" rel="noopener"><svg class="wa-ico"><use href="#wa"/></svg>Send to Harindu</a>
-        <p class="tiny">Opens WhatsApp with the details filled in. Nothing is charged and nothing is confirmed until Harindu replies.</p>
-      </div>
-    </aside>
-  </div>
-
-  <div class="how">
-    <div><h3>You send</h3><p>One tap puts your tour, date and pickup into a WhatsApp message.</p></div>
-    <div><h3>Harindu replies</h3><p>He confirms the date and agrees a pickup time with you.</p></div>
-    <div><h3>You pay on the day</h3><p>Cash after the tour. No deposit, no booking fee.</p></div>
-  </div>
- </div>
-</section>
-
 <section class="sec" id="faq"><div class="wrap">
   <div class="sec-head center"><span class="kicker">Before you book</span><h2 class="h2">Questions, <em>answered</em></h2></div>
   <div class="faq-wrap"><details open><summary>Is this a real mine or a demonstration for tourists?</summary><div class="ans"><p>A real one. The pits we visit are leased and worked commercially by local crews, and what you see on the day is whatever is actually happening. That also means conditions change: a pit can flood, a crew can move, and occasionally we go to a different mine from the one we planned.</p></div></details><details><summary>What does the price cover?</summary><div class="ans"><p>The figure shown is the total for your group of up to three people, not a price per person. It covers the private air-conditioned car, pickup and drop-off within Ratnapura city, the guide, site access and the miners' fee, and the activities listed on each tour page.</p></div></details><details><summary>Will I be pressured to buy gems?</summary><div class="ans"><p>No. There is zero sales pressure: no showroom stop is built into the day and nobody will push you to buy. If you want to buy, he will help you do it sensibly and tell you how to get the stone certified. If you do not, nobody will mention it.</p></div></details><details><summary>Can you pick us up from outside Ratnapura?</summary><div class="ans"><p>Yes, for an additional driver's fee that depends on the distance — Colombo, Galle, Ella and Udawalawe are all regularly done. Message on WhatsApp with where you are staying and you will get a figure, not a guess.</p></div></details><details><summary>How do we pay, and is a deposit needed?</summary><div class="ans"><p>No deposit when you book direct. Pay Harindu on the day in cash, in US dollars or Sri Lankan rupees. Booking through GetYourGuide works too, with their cancellation terms.</p></div></details><details><summary>What if the weather is bad?</summary><div class="ans"><p>Mining does not stop for rain, so neither does the gem tour — bring a jacket. Waterfall swimming is weather-dependent and will not go ahead in high water.</p></div></details></div>
 </div></section>
+
+<section class="sec gems" id="gems">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">Gem school, short version</span>
+      <h2 class="h2">What you might <em>find</em></h2>
+      <p class="lead">Sri Lanka produces an unusual number of gem species for its size. These are the stones that turn up around Ratnapura.</p>
+    </div>
+    <div class="gem-row four"><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8h24l8 10-20 20L4 18z" fill="#2B4D96"/><path d="M4 18h40M12 8l4 10-4 0M36 8l-4 10 4 0M16 18l8 20 8-20" stroke="#A9C0EE" stroke-width="1.2" fill="none"/></svg>
+  <h3>Blue sapphire</h3><p>The stone Ratnapura is built on. Ceylon blue runs lighter and brighter than Burmese or Australian material, and the best of it is cornflower.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 8h24l8 10-20 20L4 18z" fill="#E4825C"/><path d="M4 18h40M16 18l8 20 8-20" stroke="#FBD9C8" stroke-width="1.2" fill="none"/><path d="M12 8h12l-8 10z" fill="#EFA98A"/></svg>
+  <h3>Padparadscha</h3><p>Pink and orange at the same time, named for the lotus blossom. Sri Lanka is its classic source and a true one is rarer than a fine blue.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="19" ry="15" fill="#A11B38"/><ellipse cx="24" cy="24" rx="11" ry="8" fill="none" stroke="#E8788F" stroke-width="1.2"/><path d="M5 24h38M24 9v30M11 13l26 22M37 13L11 35" stroke="#C7405C" stroke-width=".9"/></svg>
+  <h3>Ruby</h3><p>Red corundum — chemically the same mineral as sapphire, coloured by chromium instead of iron and titanium.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l17 10v20L24 44 7 34V14z" fill="#D9A520"/><path d="M7 14l17 10 17-10M24 24v20M7 34l17-10 17 10" stroke="#F7E3A6" stroke-width="1.2" fill="none"/></svg>
+  <h3>Yellow sapphire</h3><p>Common in the same gravel as the blues, from pale straw to deep golden.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ce" x1="0" x2="1"><stop offset=".4" stop-color="#8F6B22" stop-opacity="0"/><stop offset=".5" stop-color="#FFF3CC"/><stop offset=".6" stop-color="#8F6B22" stop-opacity="0"/></linearGradient></defs><ellipse cx="24" cy="24" rx="14" ry="19" fill="#9A7A2E"/><ellipse cx="24" cy="24" rx="14" ry="19" fill="url(#ce)"/></svg>
+  <h3>Cat's eye</h3><p>Chrysoberyl with a band of light that slides across the dome as you turn it. Sri Lanka produces the benchmark material.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="18" ry="15" fill="#DDE4EC"/><ellipse cx="20" cy="20" rx="10" ry="6" fill="#9FBDE8" opacity=".75"/><ellipse cx="17" cy="18" rx="4" ry="2" fill="#fff"/></svg>
+  <h3>Moonstone</h3><p>Feldspar with a blue sheen floating under the surface. Mined mostly around Meetiyagoda rather than here, but you will see plenty of it.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 12-15 26L9 17z" fill="#C2436A"/><path d="M9 17h30M24 5l-5 12 5 26 5-26-5-12" stroke="#F0A6BC" stroke-width="1.1" fill="none"/></svg>
+  <h3>Spinel</h3><p>Mistaken for ruby for most of history, including in more than one crown jewel. Sri Lanka yields fine red, pink and blue.</p></div><div class="gem"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 7v16l-14 9-14-9V13z" fill="#7A2E1E"/><path d="M10 13l14 8 14-8M24 21v17" stroke="#C97A62" stroke-width="1.2" fill="none"/><circle cx="24" cy="21" r="3" fill="#E3A58F" opacity=".6"/></svg>
+  <h3>Garnet & tourmaline</h3><p>The everyday stones of the gravel — useful for learning to tell weight, lustre and colour apart before you handle anything expensive.</p></div></div>
+    <p class="gems-foot">Ask Harindu, he grew up around the gem trade!</p>
+    <p style="text-align:center;margin-top:22px"><a class="btn btn-line" style="color:#F1E7D4;border-color:rgba(241,231,212,.5)" href="/guides/gem-mining-in-ratnapura/">How the mining works</a></p>
+  </div>
+</section>
 
 </main>
 

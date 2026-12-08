@@ -539,7 +539,7 @@ dialog::backdrop{background:rgba(30,20,12,.62)}
   .book-box{position:relative;top:0}
   .tiles{grid-template-columns:1fr}
   .gem-row.four{grid-template-columns:repeat(2,1fr)}
-  .host-photo{margin-bottom:170px}
+  .about .host-photo{margin-bottom:170px}
   .host-photo .polaroid.two{right:-8px;bottom:-178px;width:150px;height:184px}
 }
 @media (max-width:760px){
@@ -552,4 +552,122 @@ dialog::backdrop{background:rgba(30,20,12,.62)}
   .phero-art .polaroid{width:140px;height:176px}
   .cta-note{padding:22px}
   .article p,.prose p{font-size:1.02rem}
+}
+
+/* ---- phone polish: comfortable tap targets, no edge bleed ---- */
+.hero,.sec,.phero{overflow-x:clip}
+.brand small{font-size:.76rem}
+.crumbs{padding-top:8px;gap:0 4px}
+.crumbs a{display:inline-block;padding:11px 4px}
+.crumbs [aria-current]{padding:11px 4px}
+.gyg{padding:12px 0}
+.related .tlink{display:block;padding:9px 0}
+.btn-sm{min-height:44px}
+.footer li a{display:inline-block;padding:9px 0}
+.menu-btn{width:48px;height:48px}
+.summary,summary{min-height:48px}
+@media (max-width:760px){
+  .nav .wrap{gap:14px}
+  .nav.open .nav-links a{padding:14px 0}
+  .opt span{padding:16px}
+  .field input,.field select{min-height:48px;font-size:16px}  /* 16px stops iOS zooming into fields */
+  .field textarea{font-size:16px}
+}
+
+/* =====================================================================
+   Phone layout: short, scannable, grid-first. Detail lives one tap away
+   on each tour's own page.
+   ===================================================================== */
+@media (max-width:760px){
+  .sec{padding:42px 0}
+  .sec-head{margin-bottom:22px}
+  .h2{font-size:clamp(1.65rem,7vw,2.1rem);margin:6px 0 8px}
+  #tours .lead,#day .lead,#gems .lead,#reviews .lead,#guides .lead,.moments .lead{display:none}
+  .packages .btn-line,#day>.wrap>p{margin-top:22px!important}
+
+  /* hero: headline, photo, two buttons -- nothing else */
+  .hero{padding:22px 0 62px}
+  .hero .wrap{display:grid;grid-template-columns:1fr;gap:14px}
+  .hero-copy{display:contents}
+  .hero .note{order:1;font-size:1.35rem;margin:0}
+  .hero h1{order:2;font-size:2.05rem;line-height:1.05}
+  .hero-art{order:3;min-height:0;height:292px;max-width:none;margin:2px 0 0}
+  .hero-ctas{order:4;display:grid;grid-template-columns:1.25fr 1fr;gap:10px;margin:2px 0 0}
+  .hero-ctas .btn{padding:13px 10px;font-size:.95rem}
+  .hero .intro,.hero .facts,.hero-art .polaroid,.hero-art .stamp{display:none}
+  .hero-art .arch{position:relative;width:78%;height:292px;right:auto;margin:0 auto;border-width:6px}
+  .hero-tag{right:4px;top:18px;font-size:.78rem;padding:7px 11px}
+
+  /* tours: two across */
+  .packages .pkg-grid:not(.three){grid-template-columns:1fr 1fr;gap:12px}
+  .pkg-grid:not(.three) .pkg{border-radius:14px}
+  .pkg-grid:not(.three) .pkg-media{height:104px}
+  .pkg-grid:not(.three) .pkg-body{padding:12px 12px 14px}
+  .pkg-grid:not(.three) .pkg-kicker,.pkg-grid:not(.three) .pkg p,.pkg-grid:not(.three) .incl,
+  .pkg-grid:not(.three) .gyg,.pkg-grid:not(.three) .pkg-actions .btn-wa,.pkg-grid:not(.three) .price-note{display:none}
+  .pkg-grid:not(.three) .pkg h3{font-size:.98rem;line-height:1.2;margin:0 0 8px;min-height:2.4em}
+  .pkg-grid:not(.three) .price-row{margin-bottom:10px}
+  .pkg-grid:not(.three) .price{font-size:1.6rem}
+  .pkg-grid:not(.three) .pkg-actions{grid-template-columns:1fr}
+  .pkg-grid:not(.three) .pkg-actions .btn{padding:9px 8px;font-size:.84rem}
+  .pkg .ribbon{font-size:.62rem;padding:4px 9px 4px 10px;top:9px}
+  .pkg .dur{font-size:.68rem;padding:3px 8px;bottom:8px;right:8px}
+
+  /* step by step: a grid, not a long ladder */
+  .trail{display:grid;grid-template-columns:1fr 1fr;gap:26px 14px;max-width:none}
+  .trail::before{display:none}
+  .step{display:flex;flex-direction:column;align-items:center;text-align:center;margin:0}
+  .step-photo,.step:nth-child(even) .step-photo{order:1;margin:0;justify-self:auto;width:100%}
+  .step-mark{order:2;width:34px;height:34px;font-size:.95rem;margin:-12px 0 6px;z-index:2}
+  .step-text,.step:nth-child(even) .step-text{order:3;padding:0;text-align:center}
+  .step-text .when,.step-text p{display:none}
+  .step-text h3{font-size:.98rem;line-height:1.2;margin:0}
+  .step .polaroid{width:100%;height:auto;padding:7px 7px 16px;transform:rotate(-1.5deg)}
+  .step:nth-child(even) .polaroid{transform:rotate(1.5deg)}
+  .step .polaroid .ph{aspect-ratio:4/5;height:auto}
+  .step .polaroid::after{inset:7px 7px 16px}
+  .step .polaroid figcaption{display:none}
+  .step .polaroid.tape::before{width:56px;height:18px;margin-left:-28px;top:-9px}
+
+  /* plan & book: now high up, so tighten it */
+  .plan .how{display:none}
+  .opt-grid{grid-template-columns:1fr 1fr!important;gap:8px}
+  .opt span{padding:12px 12px!important;font-size:.92rem}
+  .opt span small{font-size:.76rem}
+  .fields{grid-template-columns:1fr 1fr!important;gap:10px}
+  .fields .field:nth-child(-n+2),.fields .field.full{grid-column:1/-1}
+  .field textarea{min-height:64px}
+  .form{gap:20px}
+  .plan .sec-head .lead{font-size:.98rem}
+
+  /* host: just the person and the line that matters */
+  .host .promises{display:none}
+  .host-photo .polaroid{width:230px;height:auto}
+  .host .wrap{gap:26px}
+  .host blockquote{font-size:1.05rem;margin:14px 0}
+
+  /* gallery: four photos, not eight */
+  .board.four figure:nth-child(n+5){display:none}
+
+  /* swipe rails for reviews / guides / other tours */
+  .rail{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:6px 24px 16px;max-width:none!important;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .rail>*{flex:0 0 80%;scroll-snap-align:center;transform:none!important}
+  .rail .incl,.rail .gyg,.rail .pkg p{display:none}
+  .reviews-cta{margin-top:10px}
+
+  /* gem school: now last, and just a strip of stones */
+  #gems .gem-row.four{grid-template-columns:repeat(4,1fr);gap:10px}
+  #gems .gem{padding:14px 6px 12px;border-radius:12px}
+  #gems .gem svg{width:44px;height:44px;margin-bottom:6px}
+  #gems .gem h3{font-size:.76rem;line-height:1.15}
+  #gems .gem p,#gems .gems-foot{display:none}
+  .footer{padding:44px 0 96px}
+  .footer .grid{grid-template-columns:1fr 1fr;gap:24px 14px}
+  .footer .grid>div:first-child,.footer .grid>div:last-child{grid-column:1/-1}
+  .footer li a{padding:7px 0;font-size:.92rem}
+  .footer p{margin-top:12px}
+  .footer .bottom{margin-top:26px}
+  .faq-wrap details{margin-bottom:8px}
+  summary{padding:16px 18px}
 }

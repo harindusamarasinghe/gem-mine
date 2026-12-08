@@ -53,7 +53,7 @@ PHOTOS = {
     "guests-harindu": ("guests-with-harindu.jpg",
         "Harindu with two guests in front of a carved wooden doorway in Ratnapura",
         "Pickup, the start of the day"),
-    "bopath-ella": ("bopath-ella.png",
+    "bopath-ella": ("bopath-ella.jpg",
         "Bopath Ella Waterfall near Ratnapura, which falls in the shape of a bo leaf",
         "Bopath Ella"),
     "harindu": ("harindu-portrait.jpg",
