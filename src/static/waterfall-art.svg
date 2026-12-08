@@ -1,0 +1,14 @@
+<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="260" fill="#CFE0D2"/>
+      <circle cx="320" cy="50" r="26" fill="#F5D9A8"/>
+      <path d="M0 120 C60 70 120 90 170 60 C230 30 300 80 400 50 V260 H0Z" fill="#5E8C61"/>
+      <path d="M0 160 C80 120 130 140 200 110 C260 90 330 130 400 110 V260 H0Z" fill="#3E6B45"/>
+      <path d="M200 70 C170 110 160 150 175 200 C185 225 215 225 225 200 C240 150 230 110 200 70Z" fill="#EAF4F4"/>
+      <path d="M200 82 C188 120 185 160 196 205 M206 90 C214 130 216 165 208 205" stroke="#B7D6DA" stroke-width="3" fill="none"/>
+      <path d="M200 70 V215" stroke="#9CC3C8" stroke-width="2"/>
+      <ellipse cx="200" cy="222" rx="120" ry="20" fill="#7FB3BA"/>
+      <ellipse cx="200" cy="222" rx="80" ry="10" fill="#A9D1D4"/>
+      <path d="M0 230 C60 215 120 240 200 238 C280 236 340 215 400 228 V260 H0Z" fill="#2E4F35"/>
+      <g fill="#24412B"><path d="M40 210 l8 -60 l8 60z"/><path d="M350 205 l9 -70 l9 70z"/><path d="M75 215 l6 -40 l6 40z"/></g>
+      
+    </svg>
